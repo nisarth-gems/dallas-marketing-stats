@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dallas-marketing-stats.netlify.app/sitemap.xml
